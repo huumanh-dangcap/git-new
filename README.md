@@ -12,3 +12,4 @@ Chạy file chính bằng lệnh sau trong Terminal:
 ```bash
 python main.py 
 ``` 
+- [x] Day 3: Branching & Merging
